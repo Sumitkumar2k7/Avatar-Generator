@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.animated-border {
+  animation: borderGlow 2.5s infinite alternate;
+}
+
+@keyframes borderGlow {
+  0% {
+    border-color: #6366f1;
+  }
+  100% {
+    border-color: #ec4899;
+  }
+}
